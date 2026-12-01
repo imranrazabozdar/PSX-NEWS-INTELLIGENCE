@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
  "method": "Each weekday the live top 10 of every ranking is recorded with the whole eligible group. A snapshot is scored against the next 1, 5 and 10 sessions: top-10 average return minus group average return. Scoring weights are not changed while the tracker runs.",
- "generated_utc": "2026-11-27T21:36:12Z",
- "snapshots": 7,
+ "generated_utc": "2026-12-01T03:05:13Z",
+ "snapshots": 8,
  "first_day": "2026-11-19",
- "last_day": "2026-11-27",
+ "last_day": "2026-11-30",
  "checkpoints": {
   "initial": 20,
   "early": 30,
@@ -15,20 +15,20 @@
   {
    "track": "technical",
    "horizon": 1,
-   "snapshots_scored": 6,
-   "top_avg": -0.262,
-   "group_avg": 0.156,
-   "avg_excess": -0.418,
-   "beat_rate": 0.333
+   "snapshots_scored": 7,
+   "top_avg": -0.047,
+   "group_avg": 0.142,
+   "avg_excess": -0.189,
+   "beat_rate": 0.429
   },
   {
    "track": "technical",
    "horizon": 5,
-   "snapshots_scored": 2,
-   "top_avg": -3.502,
-   "group_avg": 1.117,
-   "avg_excess": -4.619,
-   "beat_rate": 0.0
+   "snapshots_scored": 3,
+   "top_avg": -0.176,
+   "group_avg": 1.155,
+   "avg_excess": -1.331,
+   "beat_rate": 0.333
   },
   {
    "track": "technical",
@@ -42,19 +42,19 @@
   {
    "track": "fundamental",
    "horizon": 1,
-   "snapshots_scored": 6,
-   "top_avg": -0.045,
-   "group_avg": 0.156,
-   "avg_excess": -0.201,
-   "beat_rate": 0.167
+   "snapshots_scored": 7,
+   "top_avg": -0.113,
+   "group_avg": 0.142,
+   "avg_excess": -0.255,
+   "beat_rate": 0.143
   },
   {
    "track": "fundamental",
    "horizon": 5,
-   "snapshots_scored": 2,
-   "top_avg": 0.448,
-   "group_avg": 1.117,
-   "avg_excess": -0.669,
+   "snapshots_scored": 3,
+   "top_avg": 0.268,
+   "group_avg": 1.155,
+   "avg_excess": -0.887,
    "beat_rate": 0.0
   },
   {
@@ -69,20 +69,20 @@
   {
    "track": "combined",
    "horizon": 1,
-   "snapshots_scored": 6,
-   "top_avg": 0.207,
-   "group_avg": 0.156,
-   "avg_excess": 0.051,
-   "beat_rate": 0.333
+   "snapshots_scored": 7,
+   "top_avg": 0.114,
+   "group_avg": 0.142,
+   "avg_excess": -0.028,
+   "beat_rate": 0.286
   },
   {
    "track": "combined",
    "horizon": 5,
-   "snapshots_scored": 2,
-   "top_avg": 1.227,
-   "group_avg": 1.117,
-   "avg_excess": 0.109,
-   "beat_rate": 0.5
+   "snapshots_scored": 3,
+   "top_avg": 0.994,
+   "group_avg": 1.155,
+   "avg_excess": -0.161,
+   "beat_rate": 0.333
   },
   {
    "track": "combined",
@@ -96,19 +96,19 @@
   {
    "track": "technical_novol",
    "horizon": 1,
-   "snapshots_scored": 6,
-   "top_avg": 1.065,
-   "group_avg": 0.156,
-   "avg_excess": 0.908,
+   "snapshots_scored": 7,
+   "top_avg": 1.212,
+   "group_avg": 0.142,
+   "avg_excess": 1.07,
    "beat_rate": 1.0
   },
   {
    "track": "technical_novol",
    "horizon": 5,
-   "snapshots_scored": 2,
-   "top_avg": 6.571,
-   "group_avg": 1.117,
-   "avg_excess": 5.454,
+   "snapshots_scored": 3,
+   "top_avg": 6.621,
+   "group_avg": 1.155,
+   "avg_excess": 5.465,
    "beat_rate": 1.0
   },
   {
@@ -128,6 +128,7 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-30"
  ]
 }
